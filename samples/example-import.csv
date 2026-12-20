@@ -1,0 +1,5 @@
+title,link,platform,difficulty,patterns,key_insight,minutes,solved_on
+Best Time to Buy and Sell Stock,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/,LeetCode,Easy,Arrays; Greedy,Track the lowest price so far. Answer is the best price minus that low.,10,2026-12-10
+Binary Search,https://leetcode.com/problems/binary-search/,LeetCode,Easy,Binary search,"lo <= hi, mid = lo + (hi - lo) / 2. Move the side that can't hold the target.",8,2026-12-12
+Top K Frequent Elements,https://leetcode.com/problems/top-k-frequent-elements/,LeetCode,Medium,Hashing; Heap,Count with a map. Bucket by count or keep a min-heap of size k.,22,2026-12-15
+Course Schedule,https://leetcode.com/problems/course-schedule/,LeetCode,Medium,Graphs; Topological sort,Kahn's algorithm. If you can't take every course the graph has a cycle.,35,2026-12-18
